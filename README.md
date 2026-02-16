@@ -99,6 +99,9 @@ Production-ready Airflow DAGs for healthcare data engineering. EMR Serverless ba
 [![terraform-snowflake-infra](https://img.shields.io/badge/terraform--snowflake--infra-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)](https://github.com/ale3385/terraform-snowflake-infra)
 Infrastructure as Code for Snowflake. Modular Terraform managing warehouses, databases, RBAC roles, grants, and S3 storage integrations across environments.
 
+[![spark-kafka-lakehouse](https://img.shields.io/badge/spark--kafka--lakehouse-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)](https://github.com/ale3385/spark-kafka-lakehouse)
+Data lakehouse with Medallion architecture (Bronze/Silver/Gold). Spark Structured Streaming + Kafka for fintech transactions, Delta Lake, batch and real-time pipelines.
+
 ---
 
 ## Connect
