@@ -88,6 +88,19 @@ Sources (APIs, S3, SFTP, Databases)
 
 ---
 
+## Featured Projects
+
+[![dbt-snowflake-healthcare](https://img.shields.io/badge/dbt--snowflake--healthcare-FF694B?style=for-the-badge&logo=dbt&logoColor=white)](https://github.com/ale3385/dbt-snowflake-healthcare)
+Production-grade dbt project for healthcare claims analytics on Snowflake. Dimensional modeling, incremental processing, data quality testing, SCD Type 2 snapshots.
+
+[![airflow-data-pipelines](https://img.shields.io/badge/airflow--data--pipelines-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)](https://github.com/ale3385/airflow-data-pipelines)
+Production-ready Airflow DAGs for healthcare data engineering. EMR Serverless batch processing, S3-to-Snowflake ingestion, dbt orchestration, API data pulls.
+
+[![terraform-snowflake-infra](https://img.shields.io/badge/terraform--snowflake--infra-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)](https://github.com/ale3385/terraform-snowflake-infra)
+Infrastructure as Code for Snowflake. Modular Terraform managing warehouses, databases, RBAC roles, grants, and S3 storage integrations across environments.
+
+---
+
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandro-d-ramos/)
