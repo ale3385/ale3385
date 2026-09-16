@@ -1,6 +1,6 @@
 Lo enfocaría en **Data Engineering como especialidad principal**, con AI como extensión concreta de tu experiencia. Esta versión está lista para pegar:
 
-```markdown
+
 # Alejandro Ramos
 
 **Senior Data & AI Engineer · Cloud Data Architecture**  
@@ -55,7 +55,7 @@ Start with the business problem. Keep the architecture understandable. Make data
 [LinkedIn](https://www.linkedin.com/in/alejandro-d-ramos/) ·
 [DAR Analytics](https://daranalytics.io) ·
 [Email](mailto:ale3385@gmail.com)
-```
+
 
 ---
 
