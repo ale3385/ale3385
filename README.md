@@ -1,6 +1,3 @@
-Lo enfocaría en **Data Engineering como especialidad principal**, con AI como extensión concreta de tu experiencia. Esta versión está lista para pegar:
-
-
 # Alejandro Ramos
 
 **Senior Data & AI Engineer · Cloud Data Architecture**  
@@ -14,6 +11,12 @@ Co-Founder of **[DAR Analytics](https://daranalytics.io)**, where I help organiz
 
 ## What I Build
 
+### AI Applications & Backend Systems
+- Python/FastAPI services backed by PostgreSQL and Redis.
+- RAG pipelines with incremental ingestion, embeddings, and tenant-scoped vector retrieval.
+- Agent workflows with LangGraph, human approval, retries, and model fallback.
+- LLM tracing and token/cost visibility with Langfuse.
+
 ### Data Platforms & Pipelines
 - Batch and streaming pipelines using Python, SQL, Spark, and AWS.
 - Cloud warehouses on Snowflake and Redshift, including warehouse migrations and dimensional modeling.
@@ -25,11 +28,6 @@ Co-Founder of **[DAR Analytics](https://daranalytics.io)**, where I help organiz
 - Reproducible development environments with Poetry, Docker, and Dev Containers.
 - Data quality controls, lineage, and observability across ingestion, transformation, and consumption.
 
-### AI Applications & Backend Systems
-- Python/FastAPI services backed by PostgreSQL and Redis.
-- RAG pipelines with incremental ingestion, embeddings, and tenant-scoped vector retrieval.
-- Agent workflows with LangGraph, human approval, retries, and model fallback.
-- LLM tracing and token/cost visibility with Langfuse.
 
 ## Selected Experience
 
