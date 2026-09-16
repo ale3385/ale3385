@@ -1,22 +1,61 @@
+Lo enfocaría en **Data Engineering como especialidad principal**, con AI como extensión concreta de tu experiencia. Esta versión está lista para pegar:
+
+```markdown
 # Alejandro Ramos
 
-**Senior Data Engineer** | M.S. Statistics | Miami, FL
+**Senior Data & AI Engineer · Cloud Data Architecture**  
+20+ years building enterprise data systems · Remote — US / Global
 
-Building scalable data platforms and analytics infrastructure for healthcare and fintech.
+I build reliable data platforms and the AI applications that run on them.
 
-Founder of **[DAR Analytics](https://daranalytics.io)** — a data engineering consultancy focused on designing modern data architectures, implementing robust ELT pipelines, and enabling data-driven decision making for organizations in regulated industries.
+My work combines hands-on engineering with architectural ownership: designing pipelines, modernizing warehouses, establishing data quality standards, and taking systems from initial design into production.
 
----
+Co-Founder of **[DAR Analytics](https://daranalytics.io)**, where I help organizations build modern data infrastructure and turn governed data into useful analytics and AI products.
 
-## What I Do
+## What I Build
 
-I design and build end-to-end data platforms with a focus on reliability, scalability, and cost efficiency. My work spans the full data lifecycle — from ingestion and transformation to modeling and observability.
+### Data Platforms & Pipelines
+- Batch and streaming pipelines using Python, SQL, Spark, and AWS.
+- Cloud warehouses on Snowflake and Redshift, including warehouse migrations and dimensional modeling.
+- Modular dbt transformations with versioned data contracts, automated tests, and freshness checks.
+- Airflow orchestration with dependency-aware scheduling, sensors, retries, and SLA monitoring.
 
-**Core areas:**
-- **Data Modeling & Transformation** — Dimensional modeling, slowly changing dimensions, and modular SQL transformations with dbt on Snowflake
-- **Pipeline Orchestration** — Production Airflow DAGs with complex dependency management, SLA monitoring, and retry strategies (Astronomer)
-- **Cloud Data Infrastructure** — AWS-native architectures using S3, EMR Serverless (PySpark), and Snowflake as the central warehouse
-- **Data Quality** — Schema enforcement, freshness checks, and automated testing integrated into the transformation layer
+### Reliable Engineering & Delivery
+- CI/CD for data systems, including dbt slim CI and contract validation.
+- Reproducible development environments with Poetry, Docker, and Dev Containers.
+- Data quality controls, lineage, and observability across ingestion, transformation, and consumption.
+
+### AI Applications & Backend Systems
+- Python/FastAPI services backed by PostgreSQL and Redis.
+- RAG pipelines with incremental ingestion, embeddings, and tenant-scoped vector retrieval.
+- Agent workflows with LangGraph, human approval, retries, and model fallback.
+- LLM tracing and token/cost visibility with Langfuse.
+
+## Selected Experience
+
+- **Disney / Marvel, through DAR Analytics:** Snowflake and dbt pipelines, data contracts, Airflow orchestration, and reproducible delivery.
+- **ConsumerAffairs:** Data platform engineering, a Redshift-to-Snowflake migration, and production ML workflows.
+- **Bridge Corp:** AWS infrastructure processing petabytes per month across batch and streaming workloads.
+- **IBM:** Led a distributed team of 12 DBAs supporting financial applications across five countries.
+
+## Core Stack
+
+**Data:** Snowflake · dbt · Airflow · Databricks · Spark · Kafka  
+**Cloud:** AWS · Azure Data Factory · GCP BigQuery  
+**Backend:** Python · SQL · FastAPI · PostgreSQL · Redis  
+**Delivery:** Docker · Terraform · GitHub Actions · Poetry  
+**AI:** LangGraph · LangChain · pgvector · LiteLLM · Langfuse
+
+## How I Work
+
+Start with the business problem. Keep the architecture understandable. Make data contracts explicit, test critical assumptions, and design for the people who will operate the system.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/alejandro-d-ramos/) ·
+[DAR Analytics](https://daranalytics.io) ·
+[Email](mailto:ale3385@gmail.com)
+```
 
 ---
 
